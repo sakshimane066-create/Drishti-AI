@@ -1,7 +1,6 @@
 
 easyocr
 opencv-python
+ultralytics
 pyttsx3
 numpy
-opencv-python
-ultralytics

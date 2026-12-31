@@ -1,4 +1,5 @@
 
+from modules.voice_output import speak_text
 import cv2
 import time
 
@@ -48,6 +49,8 @@ def main():
 
                 print("\nScene Description:")
                 print(description)
+
+                speak_text(description)
 
                 last_print = time.time()
 
