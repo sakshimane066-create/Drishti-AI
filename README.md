@@ -10,6 +10,7 @@ This project uses object detection and scene description to identify objects and
 - OpenCV
 - YOLOv8
 - Ultralytics
+-  pyttsx3
 
 ## Current Implemented Features
 - Captures live video using a webcam.
@@ -17,6 +18,7 @@ This project uses object detection and scene description to identify objects and
 - Identifies the approximate horizontal position of detected objects (left, centre and right).
 - Generates simple natural-language scene descriptions.
 - Displays detected objects with bounding boxes.
+- Speaks scene descriptions aloud.
 
 ## Project Structure
 - `modules/object_detection.py` – Object detection module.
@@ -61,6 +63,7 @@ The current prototype identifies objects and their approximate horizontal positi
 - Text recognition (OCR).
 - Mobile application integration.
 - Improved environmental understanding.
+- Voice-based output for scene descriptions
 
 ## Team Project
 Drishti-AI is a collaborative project developed by the CodeNova team.
