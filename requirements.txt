@@ -1,6 +1,4 @@
-
-easyocr
-opencv-python
 ultralytics
+opencv-python
 pyttsx3
 numpy
