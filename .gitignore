@@ -2,3 +2,7 @@
 venv/
 __pycache__/
 *.pyc
+.env
+*.log
+object_detection_backup.py
+desktop_app/captures/*

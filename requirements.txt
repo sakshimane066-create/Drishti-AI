@@ -1,5 +1,4 @@
-
-easyocr
-opencv-python
-pyttsx3
-numpy
+Python
+OpenCV
+YOLOv8
+Ultralytics
