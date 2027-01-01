@@ -3,3 +3,14 @@ __pycache__/
 *.pyc
 desktop_app/captures/*
 !desktop_app/captures/.gitkeep
+
+venv/
+__pycache__/
+*.pyc
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.vscode/
+*.pt
