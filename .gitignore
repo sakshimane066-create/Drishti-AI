@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 venv/
 __pycache__/
@@ -6,3 +7,21 @@ __pycache__/
 *.log
 object_detection_backup.py
 desktop_app/captures/*
+=======
+.venv/
+__pycache__/
+*.pyc
+desktop_app/captures/*
+!desktop_app/captures/.gitkeep
+
+venv/
+__pycache__/
+*.pyc
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.vscode/
+*.pt
+>>>>>>> origin/main

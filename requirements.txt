@@ -1,4 +1,5 @@
-Python
-OpenCV
-YOLOv8
-Ultralytics
+ultralytics
+opencv-python
+pyttsx3
+numpy
+gTTS
