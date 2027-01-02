@@ -32,6 +32,40 @@ The first run needs internet to download the models. Hindi and Marathi speech an
 ## Controls
 Click the camera window, then press **V** (voice command), **R** (read text), **S** (stop speaking) or **Q** (quit).
 
+## Hardware Integration (Planned)
+The current prototype uses a laptop webcam. The glasses will act as the eyes and ears, while a connected computer or phone does the processing.
+
+```mermaid
+flowchart LR
+    C[Camera on glasses] -->|USB or Wi-Fi| P[Laptop, later Android phone]
+    D[Distance sensor] --> M[Microcontroller]
+    M -->|Wi-Fi| P
+    M --> V[Vibration alert]
+    P --> A[Open-ear or bone conduction earphones]
+    B[Microphone and button] --> P
+```
+
+| Stage | Hardware | Processing | Goal |
+|---|---|---|---|
+| 1 | USB webcam clipped to glasses, earphones | Laptop in a backpack | Test the idea while walking with a sighted helper |
+| 2 | XIAO ESP32S3 Sense (camera, Wi-Fi), battery | Laptop or PC on the same network | Make the glasses wireless |
+| 3 | Glasses camera, VL53L1X distance sensor, vibration motor, button | Android phone | Portable device |
+
+### Real-time processing
+1. The camera sends frames to the processing device.
+2. Only the newest frame is processed, so alerts do not lag behind.
+3. YOLOE finds objects and their side (left, centre, right).
+4. The distance sensor checks for close obstacles straight ahead and triggers vibration without waiting for the camera model.
+5. Speech is limited to new or important changes. Text is read mainly on request.
+
+### Software changes needed
+- Make the camera source configurable (USB camera number or Wi-Fi stream address).
+- Read frames in a separate thread and keep only the latest one.
+- For Android, write a mobile app, export the model to a mobile format such as TFLite, and replace the Windows-only audio playback.
+
+### Challenges to test
+Battery life, heat, weight on the frame, Wi-Fi delay, low light, motion blur and sensor range in bright sunlight.
+
 ## Limitations
 - It does not measure distance or speed, or guarantee obstacle avoidance.
 - It can miss or misidentify objects, including stairs and potholes.
